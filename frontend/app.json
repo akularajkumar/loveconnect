@@ -1,0 +1,42 @@
+{
+  "expo": {
+    "name": "LoveConnect",
+    "slug": "loveconnect",
+    "version": "1.0.0",
+    "scheme": "loveconnect",
+    "owner": "rajkumarunvired",
+    "orientation": "portrait",
+    "entryPoint": "./index.js",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": false,
+    "ios": {
+      "supportsTabletMode": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "notificationColor": "#FF69B4",
+      "permissions": [
+        "POST_NOTIFICATIONS",
+        "DETECT_SCREEN_CAPTURE"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/notification-icon.png",
+          "color": "#FF69B4",
+          "sounds": ["./assets/notification-sound.wav"],
+          "defaultChannel": "default"
+        }
+      ]
+    ]
+  }
+}
